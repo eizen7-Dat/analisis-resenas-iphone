@@ -2,7 +2,7 @@
 
 Análisis de opiniones de compradores de iPhone (septiembre 2021 a septiembre 2024) con **Excel, Python, SQL Server y Power BI**.
 
-![Dashboard](dashboardPowerBI.png)
+![Dashboard](dashboardPowerBI.PNG)
 
 ## Datos
 
@@ -37,27 +37,27 @@ Excel (diagnóstico) → Python (limpieza y análisis) → SQL Server (consultas
 
 **Datos originales (3062 filas)**
 
-![Datos originales (3062 filas)](excel_datosOriginales.png)
+![Datos originales (3062 filas)](excel_datosOriginales.PNG)
 
 **Datos sin duplicados (2476 filas)**
 
-![Datos sin duplicados (2476 filas)](excel_datosSinDuplicados.png)
+![Datos sin duplicados (2476 filas)](excel_datosSinDuplicados.PNG)
 
 **Reseñas por estrellas**
 
-![Reseñas por estrellas](excel_TDestrellas.png)
+![Reseñas por estrellas](excel_TDestrellas.PNG)
 
 **Reseñas por país**
 
-![Reseñas por país](excel_TDpaises.png)
+![Reseñas por país](excel_TDpaises.PNG)
 
 **Reseñas por año**
 
-![Reseñas por año](excel_TDaños.png)
+![Reseñas por año](excel_TDaños.PNG)
 
 **Compras verificadas**
 
-![Compras verificadas](excel_TDverificadas.png)
+![Compras verificadas](excel_TDverificadas.PNG)
 
 **Conclusiones**
 
@@ -72,35 +72,35 @@ Excel (diagnóstico) → Python (limpieza y análisis) → SQL Server (consultas
 
 **Carga sin limpiar**
 
-![Carga sin limpiar](py_filasTotalesSinLimpiar.png)
+![Carga sin limpiar](py_filasTotalesSinLimpiar.PNG)
 
 **Limpieza**
 
-![Limpieza](py_Limpieza.png)
+![Limpieza](py_Limpieza.PNG)
 
 **Clasificación con función**
 
-![Clasificación con función](py_clasificacionEstrellasFuncion.png)
+![Clasificación con función](py_clasificacionEstrellasFuncion.PNG)
 
 **Clasificación con NumPy**
 
-![Clasificación con NumPy](py_clasificacionEstrellasNumpy.png)
+![Clasificación con NumPy](py_clasificacionEstrellasNumpy.PNG)
 
 **Cantidad de reseñas por sentimiento**
 
-![Cantidad de reseñas por sentimiento](py_GraficoCantidadReseñas.png)
+![Cantidad de reseñas por sentimiento](py_GraficoCantidadReseñas.PNG)
 
 **Tabla de características**
 
-![Tabla de características](python_tabla_caracteristicas.png)
+![Tabla de características](python_tabla_caracteristicas.PNG)
 
 **Gráfico de características**
 
-![Gráfico de características](python_Graficocaracteristicas.png)
+![Gráfico de características](python_Graficocaracteristicas.PNG)
 
 **Exportación del CSV limpio**
 
-![Exportación del CSV limpio](python_exportar_csv.png)
+![Exportación del CSV limpio](python_exportar_csv.PNG)
 
 **Conclusiones**
 
@@ -116,31 +116,31 @@ Script: [ConsultasApple.sql](ConsultasApple.sql)
 
 **Comprobación de la carga**
 
-![Comprobación de la carga](sql_filasTotales.png)
+![Comprobación de la carga](sql_filasTotales.PNG)
 
 **Porcentaje por sentimiento**
 
-![Porcentaje por sentimiento](sql_PorcentajeSentimiento.png)
+![Porcentaje por sentimiento](sql_PorcentajeSentimiento.PNG)
 
 **Satisfacción por país**
 
-![Satisfacción por país](sql_satisfaccionPais.png)
+![Satisfacción por país](sql_satisfaccionPais.PNG)
 
 **Evolución por año**
 
-![Evolución por año](sql_evolucionAño.png)
+![Evolución por año](sql_evolucionAño.PNG)
 
 **Ranking de productos**
 
-![Ranking de productos](sql_rankingProductos.png)
+![Ranking de productos](sql_rankingProductos.PNG)
 
 **Vista de reseñas con modelo**
 
-![Vista de reseñas con modelo](sql_vistaReseñas.png)
+![Vista de reseñas con modelo](sql_vistaReseñas.PNG)
 
 **Reseñas por modelo**
 
-![Reseñas por modelo](sql_reseñasPorModelo.png)
+![Reseñas por modelo](sql_reseñasPorModelo.PNG)
 
 **Conclusiones**
 
@@ -153,7 +153,7 @@ Script: [ConsultasApple.sql](ConsultasApple.sql)
 
 **Proceso:** conecté Power BI a la vista `vw_resenas`, creé medidas DAX, tarjetas, gráficos y segmentadores por país y modelo.
 
-![Dashboard](dashboardPowerBI.png)
+![Dashboard](dashboardPowerBI.PNG)
 
 ```DAX
 Total reseñas = COUNTROWS(vw_resenas)
