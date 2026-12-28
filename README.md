@@ -78,10 +78,6 @@ Excel (diagnóstico) → Python (limpieza y análisis) → SQL Server (consultas
 
 ![Limpieza](py_Limpieza.PNG)
 
-**Clasificación con función**
-
-![Clasificación con función](py_clasificacionEstrellasFuncion.PNG)
-
 **Clasificación con NumPy**
 
 ![Clasificación con NumPy](py_clasificacionEstrellasNumpy.PNG)
